@@ -1,7 +1,162 @@
 {
-  "updated_at": "2026-11-21T05:35:08.599Z",
-  "count": 32,
+  "updated_at": "2026-12-20T12:01:56.144Z",
+  "count": 39,
   "tweets": [
+    {
+      "id": "2134614110285558260",
+      "url": "https://x.com/gsf_u17/status/2134614110285558260",
+      "text": "[サークル参加申請受付] \n本日までにサークルでの参加を申請いただきました方へ確認のメールをお送りしております。未達の方がいらっしゃいましたら、お手数ですが下記よりお問い合わせの程よろしくお願いいたします。\nhttps://docs.google.com/forms/d/e/1FAIpQLSe6DSe9CqE6AhUieUnacf5L5up_0uFn6DTn5E5bh3AAZ6QtuQ/viewform",
+      "created_at": "Sun Dec 20 11:37:17 +0000 2026",
+      "created_timestamp": 1797766637,
+      "author": {
+        "name": "U-17高校生日本代表プチ『U-17福岡遠征』運営",
+        "screen_name": "gsf_u17",
+        "avatar_url": "https://pbs.twimg.com/profile_images/1949693262681505792/B44drr4L_200x200.jpg"
+      },
+      "media": [],
+      "quote": null,
+      "is_repost": false,
+      "repost_label": "",
+      "discord_timestamp": "2026-12-20T11:38:26.672000+00:00"
+    },
+    {
+      "id": "2134559426841547146",
+      "url": "https://x.com/gsf_u17/status/2134559426841547146",
+      "text": "≪サークル参加申請締切まで残り３週！≫\n2027年2月28日（日）マリンメッセ福岡にて開催のU-17高校生日本代表プチオンリー「U-17福岡遠征２」のサークル参加申請は1/10(日)23:59まで！\n１２月も半分が過ぎ、そろそろ来年の話をしても良い頃に……📅当プチの詳細は→https://sites.google.com/view/gsf202702-u17/sanka",
+      "created_at": "Sun Dec 20 08:00:00 +0000 2026",
+      "created_timestamp": 1797753600,
+      "author": {
+        "name": "U-17高校生日本代表プチ『U-17福岡遠征』運営",
+        "screen_name": "gsf_u17",
+        "avatar_url": "https://pbs.twimg.com/profile_images/1949693262681505792/B44drr4L_200x200.jpg"
+      },
+      "media": [
+        {
+          "type": "photo",
+          "url": "https://pbs.twimg.com/media/HYxTlv0bIAAzQfl.jpg?name=orig",
+          "thumbnail_url": "https://pbs.twimg.com/media/HYxTlv0bIAAzQfl.jpg?name=orig",
+          "width": 1200,
+          "height": 675,
+          "altText": ""
+        }
+      ],
+      "quote": null,
+      "is_repost": false,
+      "repost_label": "",
+      "discord_timestamp": "2026-12-20T11:38:25.002000+00:00"
+    },
+    {
+      "id": "2132022723849118023",
+      "url": "https://x.com/gsf_u17/status/2132022723849118023",
+      "text": "＜当プチに関する〆切一覧表＞\n参加申請〆切まで残り４週！　プチ〆切～親イベント〆切までは２週間程度余裕があるので、先にプチ参加申請をしてロゴデータをお受け取りの上、ゆっくりサークルカットを作成されてください！　\n当プチの詳細は→https://sites.google.com/view/gsf202702-u17/sanka",
+      "created_at": "Sun Dec 13 08:00:03 +0000 2026",
+      "created_timestamp": 1797148803,
+      "author": {
+        "name": "U-17高校生日本代表プチ『U-17福岡遠征』運営",
+        "screen_name": "gsf_u17",
+        "avatar_url": "https://pbs.twimg.com/profile_images/1949693262681505792/B44drr4L_200x200.jpg"
+      },
+      "media": [
+        {
+          "type": "photo",
+          "url": "https://pbs.twimg.com/media/HYxLLOsboAAB_5M.jpg?name=orig",
+          "thumbnail_url": "https://pbs.twimg.com/media/HYxLLOsboAAB_5M.jpg?name=orig",
+          "width": 1200,
+          "height": 675,
+          "altText": ""
+        }
+      ],
+      "quote": null,
+      "is_repost": false,
+      "repost_label": "",
+      "discord_timestamp": "2026-12-20T11:38:23.287000+00:00"
+    },
+    {
+      "id": "2129943824843870440",
+      "url": "https://x.com/gsf_u17/status/2129943824843870440",
+      "text": "[サークル参加申請受付] \n本日までにサークルでの参加を申請いただきました方へ確認のメールをお送りしております。未達の方がいらっしゃいましたら、お手数ですが下記よりお問い合わせの程よろしくお願いいたします。\nhttps://docs.google.com/forms/d/e/1FAIpQLSe6DSe9CqE6AhUieUnacf5L5up_0uFn6DTn5E5bh3AAZ6QtuQ/viewform?usp=dialog",
+      "created_at": "Mon Dec 07 14:19:14 +0000 2026",
+      "created_timestamp": 1796653154,
+      "author": {
+        "name": "U-17高校生日本代表プチ『U-17福岡遠征』運営",
+        "screen_name": "gsf_u17",
+        "avatar_url": "https://pbs.twimg.com/profile_images/1949693262681505792/B44drr4L_200x200.jpg"
+      },
+      "media": [],
+      "quote": null,
+      "is_repost": false,
+      "repost_label": "",
+      "discord_timestamp": "2026-12-20T11:38:21.696000+00:00"
+    },
+    {
+      "id": "2129486003480264913",
+      "url": "https://x.com/gsf_u17/status/2129486003480264913",
+      "text": "≪サークル参加申請締切まで残り5週！≫\n2027年2月28日（日）マリンメッセ福岡にて開催のU-17高校生日本代表プチオンリー「U-17福岡遠征２」のサークル参加申請は1/10(日)23:59まで！\nいよいよ年の瀬も近付いてまいりました！　今の内にどうぞご検討ください！\n詳細は→https://sites.google.com/view/gsf202702-u17/sanka",
+      "created_at": "Sun Dec 06 08:00:01 +0000 2026",
+      "created_timestamp": 1796544001,
+      "author": {
+        "name": "U-17高校生日本代表プチ『U-17福岡遠征』運営",
+        "screen_name": "gsf_u17",
+        "avatar_url": "https://pbs.twimg.com/profile_images/1949693262681505792/B44drr4L_200x200.jpg"
+      },
+      "media": [
+        {
+          "type": "photo",
+          "url": "https://pbs.twimg.com/media/HYxDvaCbsAATNcN.jpg?name=orig",
+          "thumbnail_url": "https://pbs.twimg.com/media/HYxDvaCbsAATNcN.jpg?name=orig",
+          "width": 1200,
+          "height": 675,
+          "altText": ""
+        }
+      ],
+      "quote": null,
+      "is_repost": false,
+      "repost_label": "",
+      "discord_timestamp": "2026-12-20T11:38:19.825000+00:00"
+    },
+    {
+      "id": "2126949292745294093",
+      "url": "https://x.com/gsf_u17/status/2126949292745294093",
+      "text": "＜マリンメッセへはバス？地下鉄？＞\n最寄りバス停・マリンメッセ前から会場はすぐ目の前！　けれど帰宅時にはいつも大混雑……\n歩ける方には最寄り駅の地下鉄・呉服町駅がオススメ！　なんと9～16時の間は10分以下のペースで電車が来ます！（※天神方面行き）\n当プチ詳細は→https://sites.google.com/view/gsf202702-u17/kikaku",
+      "created_at": "Sun Nov 29 08:00:02 +0000 2026",
+      "created_timestamp": 1795939202,
+      "author": {
+        "name": "U-17高校生日本代表プチ『U-17福岡遠征』運営",
+        "screen_name": "gsf_u17",
+        "avatar_url": "https://pbs.twimg.com/profile_images/1949693262681505792/B44drr4L_200x200.jpg"
+      },
+      "media": [
+        {
+          "type": "photo",
+          "url": "https://pbs.twimg.com/media/HYI291JaoAALpul.jpg?name=orig",
+          "thumbnail_url": "https://pbs.twimg.com/media/HYI291JaoAALpul.jpg?name=orig",
+          "width": 1200,
+          "height": 675,
+          "altText": ""
+        }
+      ],
+      "quote": null,
+      "is_repost": false,
+      "repost_label": "",
+      "discord_timestamp": "2026-12-20T11:38:16.710000+00:00"
+    },
+    {
+      "id": "2126949293814931509",
+      "url": "https://x.com/gsf_u17/status/2126949293814931509",
+      "text": "地図引用：OpenStreetMap（https://www.openstreetmap.org/about）",
+      "created_at": "Sun Nov 29 08:00:03 +0000 2026",
+      "created_timestamp": 1795939203,
+      "author": {
+        "name": "U-17高校生日本代表プチ『U-17福岡遠征』運営",
+        "screen_name": "gsf_u17",
+        "avatar_url": "https://pbs.twimg.com/profile_images/1949693262681505792/B44drr4L_200x200.jpg"
+      },
+      "media": [],
+      "quote": null,
+      "is_repost": false,
+      "repost_label": "",
+      "discord_timestamp": "2026-12-20T11:38:15.771000+00:00"
+    },
     {
       "id": "2050047570240569797",
       "url": "https://x.com/gsf_u17/status/2050047570240569797",
